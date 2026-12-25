@@ -1,0 +1,9 @@
+{
+  "appId": "com.darchat.app",
+  "appName": "DarChat",
+  "webDir": "www",
+  "server": {
+    "url": "https://darchat-ovgk.onrender.com",
+    "cleartext": true
+  }
+}
